@@ -1,0 +1,22 @@
+*Bienvenid@!* En esta wiki iré realizando las actividades/TPs Que iré realizando durante mi cursada en la Tecnicatura Universitaria en Programación, para la materia Laboratorio de Computación (al momento de escribir esto).
+
+Comenzaré explicando qué es la Programación Orientada a Objetos (POO ó OOP):
+La POO es un paradigma de programación, el cual tiene la ventaja de reutilizar bloques de código sin tener que reescribirlos. Básicamente, consiste en crear clases y, a partir de éstas, crear objetos. De esta manera, el código puede ser reutilizado con facilidad.
+
+*¿Qué son las Clases y los Objetos?*
+
+Al trabajar con objetos, necesitamos definir de manera estructurada sus datos. Para ello utilizamos "moldes" que definen de manera general las características y comportamientos globales del objeto u objetos en cuestión. Una clase vendría a ser eso; un molde o plantilla que vamos a utilizar para definir los susodichos objetos, también llamados instancias.
+
+Las instancias son los objetos que podemos crear a partir de una clase, y van a tener los mismos atributos (características) y métodos (acciones) que tiene el molde. Cada instancia puede tener distintos atributos y métodos, e incluso pueden tener los propios de cada uno. Por ejemplo, supongamos que tenemos la clase "guitarra": cada guitarra tiene sus atributos (cantidad de cuerdas, el material del que están hechas, el tamaño) y sus métodos (la guitarra puede tocarse, puede afinarse, etc.). Si instanciamos objetos "guitarra" a partir de esta clase, probablemente tendrán las mismas características, pero distintos parámetros; una guitarra puede tener 6 cuerdas y estar hecha de madera, mientras que la otra tendrá 8 cuerdas, estará hecha de fibra de carbono y será más pequeña que la primera. Lo mismo ocurre con sus formas de interactuar (o sus métodos); una guitarra se puede enchufar a un parlante, mientras que la criolla no.
+
+*Los Pilares de la Programación Orientada a Objetos*
+
+Los 4 pilares de la POO son los siguientes:
+
+-Herencia: Una clase "padre" le hereda sus atributos a otra clase "hija", extendiéndole sus atributos y métodos (o parte de ellos). La clase hija puede tener sus propias características y convertirse en la clase padre de otras clases u objetos, teniendo cierta coherencia (una clase "oboe" no puede heredar de una clase "guitarra").
+
+-polimorfismo: Consiste en modificar los métodos de una clase para obtener los resultados específicos de cada subclase o instancia y así poder utilizarlos de manera distinta, sin dejar de tratarlos como variantes de la misma clase.
+
+-Encapsulamiento: La lógica del encapsulamiento consiste en proteger el contenido de una clase de agentes externos. Así, si queremos que sólo bajo ciertas circunstancias podamos cambiar algo de nuestro objeto o clase, tendremos que hacerlo a través de la ruta que proporcionemos.
+
+-Abstracción: Explicar los comportamientos y cualidades de una clase del mundo real puede resultar en algo muy complejo, por lo que una forma de simplificarlo es abstrayendo dicha clase. Es la forma de trabajar con lo necesario sin entrar en muchos detalles. La abstracción está muy relacionada con la encapsulación, con la diferencia de que no solo oculta el funcionamiento interno de un código, sino que omite detalles irrelevantes para que el diseño del objeto o clase sea más simple.
